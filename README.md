@@ -40,7 +40,7 @@ Document details showed:
 
 Video proof: [02-fim-integrity-changed.mp4](02-fim-integrity-changed.mp4)
 
-## Test 3: Custom Detection Rule with Kali
+## Test 3: Custom Detection Rule with ubuntu
 
 **Goal:** Create a custom Wazuh rule on the Manager and prove it fires when triggered from ubuntu terminal.
 

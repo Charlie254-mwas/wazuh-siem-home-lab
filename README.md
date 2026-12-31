@@ -52,6 +52,9 @@ Added to `/var/ossec/etc/rules/local_rules.xml`:
 <rule id="100002" level="12">
   <match>SOC-CUSTOM-TEST</match>
   <description>charlies custom Rule - soc Test Triggered</description>
+
+```
+
 </rule>
 
       Step 2 
@@ -73,6 +76,7 @@ Hunt and Prove
 In Threat Hunting / Discover, searched:java script SOC-CUSTOM-TEST
 
 Result - 8 hits
+
 Agent: mwas-lab-VirtualBoxfull_log.
 SOC-CUSTOM-TEST brute force test rule.
 Id: 100002 
@@ -83,6 +87,7 @@ groups: local, syslog.
 This proves the full detection loop: Manager rule -> ubuntu trigger -> Manager ingestion -> Dashboard alert
 
 Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)       
+      
        Skills Demonstrated
 
 Wazuh Manager and Agent deployment - Windows + KaliWindows and Linux.

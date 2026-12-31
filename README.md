@@ -38,7 +38,7 @@ Document details showed:
 - `Size changed from '0' to '46'`, then `'46' to '33'`
 - `rule.mitre.id: T1565.001 - Stored Data Manipulation`
 
-Video proof: [02-fim-integrity-changed.mp4](02-fim-integrity-changed.mp4)
+Video proof: [watch FIM integrity change video](https://youtu.be/1uRCPEPEU00)
 
 ## Test 3: Custom Detection Rule with ubuntu
 

@@ -80,9 +80,9 @@ rule.level: 12
 rule.description: charlies custom Rule -soc Test Triggered rule.
 groups: local, syslog.
 
-Video proof: 03-custom-rule-soc-test.mp4
+Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)
 
-This proves the full detection loop: Manager rule -> Kali trigger -> Manager ingestion -> Dashboard alert
+This proves the full detection loop: Manager rule -> ubuntu trigger -> Manager ingestion -> Dashboard alert
 
        
        Skills Demonstrated

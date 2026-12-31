@@ -88,7 +88,7 @@ This proves the full detection loop: Manager rule -> terminal trigger on manager
 
 Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)       
       
-      ## Skills Demonstrated
+## Skills Demonstrated
 
 - Wazuh Manager and Agent deployment - Windows, Kali, and Linux
 - Log collection and Threat Hunting in Discover

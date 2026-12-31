@@ -80,11 +80,9 @@ rule.level: 12
 rule.description: charlies custom Rule -soc Test Triggered rule.
 groups: local, syslog.
 
-Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)
-
 This proves the full detection loop: Manager rule -> ubuntu trigger -> Manager ingestion -> Dashboard alert
 
-       
+Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)       
        Skills Demonstrated
 
 Wazuh Manager and Agent deployment - Windows + KaliWindows and Linux.

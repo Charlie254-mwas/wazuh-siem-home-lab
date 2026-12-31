@@ -51,7 +51,7 @@ Added to `/var/ossec/etc/rules/local_rules.xml`:
 ```xml
 <rule id="100002" level="12">
   <match>SOC-CUSTOM-TEST</match>
-  <description>charlies custom Rule - soc Test Triggered</description>
+ <description>Charlie's Custom Rule - SOC Test Triggered</description> 
 
 ```
 
@@ -84,16 +84,18 @@ rule.level: 12
 rule.description: charlies custom Rule -soc Test Triggered rule.
 groups: local, syslog.
 
-This proves the full detection loop: Manager rule -> ubuntu trigger -> Manager ingestion -> Dashboard alert
+This proves the full detection loop: Manager rule -> terminal trigger on manager(logger) -> Manager ingestion -> Dashboard alert
 
 Video proof: [Watch Custom Rule SOC-CUSTOM-TEST Video](https://youtu.be/ylblpmiaBYo)       
       
-       Skills Demonstrated
+      ## Skills Demonstrated
 
-Wazuh Manager and Agent deployment - Windows + KaliWindows and Linux.
-log collection and Threat Hunting in Discover.
-File Integrity Monitoring (syscheck) in realtime mode. 
-MITRE ATT&CK mapping - T1565.001 
-Custom rule creation, validation, and testing with ubuntu as tester Alert 
-investigation using Table and JSON document views
+- Wazuh Manager and Agent deployment - Windows, Kali, and Linux
+- Log collection and Threat Hunting in Discover
+- File Integrity Monitoring (FIM) in real-time mode
+- MITRE ATT&CK mapping - T1553.001
+- Custom rule creation, validation, and testing with Ubuntu as tester
+- Alert investigation using Table and JSON document views
+
+
 
